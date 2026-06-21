@@ -1,0 +1,35 @@
+Microervice:-
+1. Before jumping into microservice , everyone should understand what is monolithic architecture. According the microservice architecture , each autonomous
+	service is itself created and implemented by monolith architecture.
+2. A standard enterprise application follows a multi tier architecture which has presentation layer, service layer , data access layer & integration layer
+3. It may also contains multiple modules to implement business features but ultimately a monolith architect build a entire application and its dependancy as a single build system and single executable
+4. Monolith Drawback:
+	1. System downtime during deployment.
+	2. Not easy to adapt new technology
+	3. Not easy to maintain code and to understand the functional logic.
+5. Microservice:
+ 1. Ms Architechture organizes an appln as a group of smaller service around business capabilities. 	
+ 2. Ms Arch seperates the business functionality to multiple independent modules that are independently responsible for performing specifically 
+ 	described standalone task.These modules can communicate each other with apis / msg queue
+ 3. Micro service Arch core principle
+ 	1, Availability 2, Scalability 2, Independent autonomous 4, Resilency 5, auto provisioning 6, continuous delivery thru devops, 7, Faiure isolation
+ 	8, Decentralized governance
+ 4. MS Design pattern
+ 	Decomposition Design pattern:-
+ 	1. 	Decomposition by business capabilities
+ 		A capability of insurance company typically includes sales, marketing , billing , claim processing etc, each capability aresaid tobe services
+ 	2. Decomposition by sub-domain
+ 		There are some god classes which is common across all services and difficult to decompose.Domain driven design helps to decompose the whole
+ 		domain to sub-domain. Each sub-domain can be taken as a microservice and developed around the bounded-context (sub-domain functional limit).
+ 		For example Order class (god class) will be used in order mgt, order delivery (sub-domain).
+ 	3. Strangler Pattern
+ 		This design pattern gradually migrate the monolithic appln to ms service by incrementally replacing functionality
+ 		This can be done by api gateway , to route traffic , building a new microservice then slowly divert the request to new ms.
+ 	Integration Design Pattern
+ 	  Its a key component that serves as a single entry point for clients to access various services. 
+ 		It acts as a reverse proxy that routes requests from clients to the appropriate microservice.
+ 		
+ 		1. Api gateway pattern-Here are key roles of api gateway
+ 		 1. Service Aggregation - A pattern that collects data from multiple services and returns a singhle response
+ 		 	
+ 		

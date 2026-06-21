@@ -1,0 +1,6 @@
+AWS:
+
+EC2:
+ 1. Ec2 instance is a vitual server provided by aws to run & test the appln.It function like a physical computer, allowing
+ 	you to choose the operating system, memory , cpu & ram you need. Pay , what you use.
+ 2. scp -i "ashok-web-app-server-key.pem" 
